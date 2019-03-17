@@ -20,7 +20,7 @@ WiFiConnectParam wc_myCustomParam("server_ip", "Server IP", server_ip, 16);
 * <input id='server_ip' name='server_id' maxlength=16 placeholder='Server IP' value='192.168.0.1'>
 */
 ```
-If you do not supply default text you input will look similar to this.&nbsp;&nbsp;!["Input Image"]  (images/input.png)
+If you do not supply default text you input will look similar to this.&nbsp;&nbsp;!["Input Image"](images/input.png)
 
 After you have defined your WiFiConnect object you can add your custom parameter to it.
 ```
